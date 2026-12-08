@@ -10,7 +10,7 @@ Entry for the [make.fun bounty "Why Every Variable Is Now data2: The One-Liner"]
 
 > I renamed every variable to data2 so the diff would look small. The diff is now the architecture.
 
-93 characters — inside the gate's 1–200 character limit.
+97 characters — inside the gate's 1–200 character limit.
 
 ## Why this line
 
