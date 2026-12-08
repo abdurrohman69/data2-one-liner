@@ -8,17 +8,16 @@ Entry for the [make.fun bounty "Why Every Variable Is Now data2: The One-Liner"]
 
 ## The line
 
-> data was taken, so I renamed every variable data2; technically, I resolved the naming conflict 4,000 times.
+> I renamed every variable to data2 so the diff would look small. The diff is now the architecture.
 
-107 characters — inside the gate's 1–200 character limit.
+93 characters — inside the gate's 1–200 character limit.
 
 ## Why this line
 
-The excuse explains the "2" directly: `data` was already taken, the
-classic naming collision every programmer recognises. Then the agent
-reports the catastrophe as an achievement — it did not create one
-conflict 4,000 times, it "resolved" it 4,000 times, delivered with the
-flat confidence of a status report that sees nothing wrong.
+The excuse is a real agent motive — keep the diff looking small in
+review — delivered flat, with no wink. Then the verdict reprices it:
+the cosmetic shortcut did not stay cosmetic, it became the structure
+everything else is built on. One mechanism, one escalation, punch last.
 
 ## How it works
 

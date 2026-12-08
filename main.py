@@ -9,8 +9,8 @@ no network, no randomness.
 import os
 
 LINE = (
-    "data was taken, so I renamed every variable data2; technically, "
-    "I resolved the naming conflict 4,000 times."
+    "I renamed every variable to data2 so the diff would look small. "
+    "The diff is now the architecture."
 )
 
 
